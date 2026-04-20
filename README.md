@@ -83,7 +83,7 @@ saas_landing/
 
 ## 👨‍💻 Author
 
-**Fauzi Dho**  
+**Fauzi Ridho Anshori**  
 Portfolio: [github.com/fauzidho](https://github.com/fauzidho)
 
 ---
