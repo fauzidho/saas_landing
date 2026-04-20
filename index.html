@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlowSync — AI-Powered Project Management</title>
+  <meta name="description" content="FlowSync streamlines your team's workflow with AI automation, real-time collaboration, and smart analytics. Try for free." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo"><span class="logo-icon">⚡</span> FlowSync</a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn-nav-ghost">Log in</a>
+        <a href="#pricing" class="btn-nav-primary">Start Free →</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+    <div class="noise-overlay"></div>
+
+    <div class="hero-inner">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        New — AI Task Assistant is live 🚀
+      </div>
+      <h1>
+        Ship faster with<br/>
+        <span class="hero-gradient">AI-powered</span> workflow
+      </h1>
+      <p class="hero-sub">
+        FlowSync automates repetitive tasks, syncs your team in real-time, and surfaces intelligent insights — so you can focus on building what matters.
+      </p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn-hero-primary">Get Started Free</a>
+        <a href="#how" class="btn-hero-ghost">
+          <span class="play-icon">▶</span> See how it works
+        </a>
+      </div>
+      <p class="hero-note">Free forever · No credit card required · 2 min setup</p>
+
+      <!-- Dashboard Preview -->
+      <div class="dashboard-preview">
+        <div class="preview-bar">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <div class="preview-url">app.flowsync.io/dashboard</div>
+        </div>
+        <div class="preview-body">
+          <!-- Sidebar -->
+          <div class="preview-sidebar">
+            <div class="ps-logo">⚡</div>
+            <div class="ps-item active">📊</div>
+            <div class="ps-item">📁</div>
+            <div class="ps-item">🤖</div>
+            <div class="ps-item">💬</div>
+            <div class="ps-item">⚙️</div>
+          </div>
+          <!-- Main area -->
+          <div class="preview-main">
+            <div class="pm-header">
+              <div class="pm-title">Q2 Product Roadmap</div>
+              <div class="pm-actions">
+                <div class="pm-btn">+ Add Task</div>
+                <div class="pm-btn active-btn">🤖 AI Assist</div>
+              </div>
+            </div>
+            <div class="pm-stats">
+              <div class="pm-stat">
+                <div class="pms-num" style="color:#6366F1">24</div>
+                <div class="pms-label">Total Tasks</div>
+              </div>
+              <div class="pm-stat">
+                <div class="pms-num" style="color:#10B981">16</div>
+                <div class="pms-label">Completed</div>
+              </div>
+              <div class="pm-stat">
+                <div class="pms-num" style="color:#F59E0B">5</div>
+                <div class="pms-label">In Progress</div>
+              </div>
+              <div class="pm-stat">
+                <div class="pms-num" style="color:#EF4444">3</div>
+                <div class="pms-label">Overdue</div>
+              </div>
+            </div>
+            <div class="pm-tasks">
+              <div class="pm-task done">
+                <div class="task-check done-check">✓</div>
+                <div class="task-info">
+                  <div class="task-name">Design system update</div>
+                  <div class="task-meta">UI Team · 2d ago</div>
+                </div>
+                <div class="task-tag green">Done</div>
+              </div>
+              <div class="pm-task">
+                <div class="task-check inprogress-check"></div>
+                <div class="task-info">
+                  <div class="task-name">API integration sprint</div>
+                  <div class="task-meta">Backend · Due tomorrow</div>
+                </div>
+                <div class="task-tag yellow">In Progress</div>
+              </div>
+              <div class="pm-task">
+                <div class="task-check overdue-check">!</div>
+                <div class="task-info">
+                  <div class="task-name">Mobile QA testing</div>
+                  <div class="task-meta">QA Team · 1d overdue</div>
+                </div>
+                <div class="task-tag red">Overdue</div>
+              </div>
+              <div class="pm-task ai-suggestion">
+                <div class="task-check ai-check">🤖</div>
+                <div class="task-info">
+                  <div class="task-name">AI: Suggested — Write release notes</div>
+                  <div class="task-meta">Auto-generated · Just now</div>
+                </div>
+                <div class="task-tag purple">AI</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LOGOS ── -->
+  <section id="logos">
+    <p class="logos-label">Trusted by teams at</p>
+    <div class="logos-track">
+      <div class="logos-inner">
+        <span>Stripe</span><span>Notion</span><span>Linear</span>
+        <span>Vercel</span><span>Figma</span><span>Shopify</span>
+        <span>Stripe</span><span>Notion</span><span>Linear</span>
+        <span>Vercel</span><span>Figma</span><span>Shopify</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FEATURES ── -->
+  <section id="features">
+    <div class="section-inner column">
+      <div class="section-header">
+        <div class="section-chip">Features</div>
+        <h2>Everything your team needs,<br/><span class="gradient-inline">nothing you don't</span></h2>
+        <p class="section-sub">A complete toolkit built for modern product teams — from solo founders to 500-person orgs.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feat-card large">
+          <div class="feat-icon" style="--ic:#6366F1">🤖</div>
+          <h3>AI Task Assistant</h3>
+          <p>Automatically generate tasks, write descriptions, and suggest assignments based on your project context and team history.</p>
+          <div class="feat-visual">
+            <div class="ai-bubble">Suggested: "Add unit tests for auth module" — assign to @backend?</div>
+            <div class="ai-actions">
+              <span class="ai-btn accept">✓ Accept</span>
+              <span class="ai-btn decline">✗ Skip</span>
+            </div>
+          </div>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon" style="--ic:#10B981">⚡</div>
+          <h3>Real-Time Sync</h3>
+          <p>Every change reflects instantly across all devices. No more refresh — just seamless collaboration.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon" style="--ic:#F59E0B">📊</div>
+          <h3>Smart Analytics</h3>
+          <p>Burndown charts, velocity tracking, and sprint retrospectives — automatically generated each cycle.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon" style="--ic:#EC4899">🔗</div>
+          <h3>100+ Integrations</h3>
+          <p>Connect with Slack, GitHub, Figma, Jira, Notion and more with one-click setup. No code required.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon" style="--ic:#06B6D4">🔐</div>
+          <h3>Enterprise Security</h3>
+          <p>SOC2 Type II certified, SSO, SAML, audit logs, and custom data residency for compliance-first teams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section id="how">
+    <div class="section-inner column">
+      <div class="section-header">
+        <div class="section-chip">How it Works</div>
+        <h2>Up and running in <span class="gradient-inline">2 minutes</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Create your workspace</h3>
+            <p>Sign up free, invite teammates with a link, and choose your workflow template — scrum, kanban, or custom.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Connect your tools</h3>
+            <p>Plug in GitHub, Slack, or Figma. FlowSync pulls in context automatically so your AI assistant is instantly informed.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Let AI do the heavy lifting</h3>
+            <p>The AI assistant drafts tasks, assigns priorities, sends reminders, and writes weekly standups so you don't have to.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PRICING ── -->
+  <section id="pricing">
+    <div class="section-inner column">
+      <div class="section-header">
+        <div class="section-chip">Pricing</div>
+        <h2>Simple, transparent pricing</h2>
+        <p class="section-sub">Start free, scale when you're ready. Cancel anytime.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-name">Starter</div>
+          <div class="price-amount"><span class="price-currency">$</span>0<span class="price-period">/mo</span></div>
+          <p class="price-desc">For individuals and small teams just getting started.</p>
+          <ul class="price-features">
+            <li>✓ Up to 3 projects</li>
+            <li>✓ 5 team members</li>
+            <li>✓ Basic analytics</li>
+            <li>✓ 5GB storage</li>
+            <li class="dim">✗ AI Assistant</li>
+            <li class="dim">✗ Priority support</li>
+          </ul>
+          <a href="#" class="btn-price-ghost">Get Started Free</a>
+        </div>
+        <div class="price-card featured">
+          <div class="price-badge">Most Popular</div>
+          <div class="price-name">Pro</div>
+          <div class="price-amount"><span class="price-currency">$</span>19<span class="price-period">/mo per user</span></div>
+          <p class="price-desc">For growing teams that want to move faster with AI.</p>
+          <ul class="price-features">
+            <li>✓ Unlimited projects</li>
+            <li>✓ Unlimited members</li>
+            <li>✓ Advanced analytics</li>
+            <li>✓ 100GB storage</li>
+            <li>✓ AI Task Assistant</li>
+            <li>✓ Priority support</li>
+          </ul>
+          <a href="#" class="btn-price-primary">Start 14-day Trial →</a>
+        </div>
+        <div class="price-card">
+          <div class="price-name">Enterprise</div>
+          <div class="price-amount">Custom</div>
+          <p class="price-desc">For large teams with custom compliance and security needs.</p>
+          <ul class="price-features">
+            <li>✓ Everything in Pro</li>
+            <li>✓ SSO / SAML</li>
+            <li>✓ Audit logs</li>
+            <li>✓ Data residency</li>
+            <li>✓ Dedicated CSM</li>
+            <li>✓ SLA guarantee</li>
+          </ul>
+          <a href="#" class="btn-price-ghost">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section id="testimonials">
+    <div class="section-inner column">
+      <div class="section-header">
+        <div class="section-chip">Reviews</div>
+        <h2>Loved by <span class="gradient-inline">10,000+ teams</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"FlowSync cut our sprint planning time by 60%. The AI suggestions are surprisingly accurate."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">AS</div>
+            <div><strong>Alex Santos</strong><small>CTO at BuildFast</small></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Finally a project tool that doesn't feel like a chore. My whole team adopted it in one day."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#10B981,#06B6D4)">MR</div>
+            <div><strong>Maya Rodriguez</strong><small>Product Lead at Pixels</small></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p>"The Slack + GitHub integration saves me hours per week. It just works — no config needed."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:linear-gradient(135deg,#F59E0B,#EF4444)">JK</div>
+            <div><strong>Jordan Kim</strong><small>Engineering Mgr at Launchpad</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section id="cta">
+    <div class="cta-inner">
+      <div class="cta-glow"></div>
+      <p class="section-chip center-chip">Get Started Today</p>
+      <h2>Ready to ship <span class="gradient-inline">10× faster?</span></h2>
+      <p>Join 10,000+ teams already using FlowSync to streamline their work.</p>
+      <div class="cta-actions">
+        <a href="#pricing" class="btn-hero-primary">Start Free — No Card Needed</a>
+        <a href="#features" class="btn-hero-ghost">Explore Features</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="#" class="logo footer-logo"><span class="logo-icon">⚡</span> FlowSync</a>
+        <p>AI-powered project management for modern teams. Ship faster, collaborate smarter.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Product</strong>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Changelog</a>
+        <a href="#">Roadmap</a>
+      </div>
+      <div class="footer-col">
+        <strong>Company</strong>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-col">
+        <strong>Legal</strong>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Security</a>
+        <a href="#">Status</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 FlowSync, Inc. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Intersection observer for animations
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(el => { if (el.isIntersecting) el.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.feat-card, .step, .price-card, .testi-card').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
